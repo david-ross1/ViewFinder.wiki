@@ -7,37 +7,23 @@
 ## Work Breakdown
 ### Day 1
 - Working on the structure and User Auth - **All**
-- ... Jonathan
-- ... Alfredo
-- ... Mohammad
 
 ### Day 2
-- AWS storage David
-- map box Jonathan
-- map box Alfredo
-- routes Mohammad
+- AWS storage - **David**
+- Map box - **Jonathan/Alfredo**
+- Routes - **Mohammad**
 
 ### Day 3
-- ... David
-- ... Jonathan
-- ... Alfredo
-- ... Mohammad
+- AWS storage - **David**
+- Map box - **Jonathan/Alfredo**
+- Routes - **Mohammad**
 
 ### Day 4
-- reviews, comments, components David
-- mapbox  Jonathan
-- comments Alfredo
-- photoes Mohammad
+- Reviews component - **David**
+- Comments component - **Jonathan/Alfredo**
+- Photoes component - **Mohammad**
 
 ### Day 5
-- ... David
-- ... Jonathan
-- ... Alfredo
-- ... Mohammad
+- Working on CSS Styling - **All**
 
-### Day 6
-- ... David
-- ... Jonathan
-- ... Alfredo
-- ... Mohammad
 
