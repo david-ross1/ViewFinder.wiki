@@ -1,5 +1,5 @@
 ### Welcome to the ViewFinder wiki!
-[ViewFinder Live Page](https://viewfinder.herokuapp.com/)
+[ViewFinder Live Page](https://)
 
 - [Background and Overview](https://github.com/david-ross1/ViewFinder/wiki/Background-and-Overview)
 - [Functioinality and MVP](https://github.com/david-ross1/ViewFinder/wiki/Functionality-and-MVP)
