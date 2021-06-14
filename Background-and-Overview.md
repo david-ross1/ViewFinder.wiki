@@ -3,4 +3,4 @@ Thankfully, the region's 20,000 miles of paved roadways provide just as many opp
 Introduce ViewFinder, the app that alerts you to all the best views and turns your driving into a destination.  Users can discover curated community chosen locations where great views can be found, and see snapshots of the views taken from the ViewFinder community as well as read contributed comments and get turn by turn directions to their chosen destination.
 
 
-![San Francisco map](https://github.com/david-ross1/ViewFinder/blob/main/frontend/publi/MAP.png)
+![San Francisco map](https://github.com/david-ross1/ViewFinder/blob/main/frontend/public/MAP.png)
