@@ -6,16 +6,16 @@
 
 ## Work Breakdown
 ### Day 1
-- ... David
+- Working on the structure and User Auth - **All**
 - ... Jonathan
 - ... Alfredo
 - ... Mohammad
 
 ### Day 2
-- ... David
-- ... Jonathan
-- ... Alfredo
-- ... Mohammad
+- AWS storage David
+- map box Jonathan
+- map box Alfredo
+- routes Mohammad
 
 ### Day 3
 - ... David
@@ -24,10 +24,10 @@
 - ... Mohammad
 
 ### Day 4
-- ... David
-- ... Jonathan
-- ... Alfredo
-- ... Mohammad
+- reviews, comments, components David
+- mapbox  Jonathan
+- comments Alfredo
+- photoes Mohammad
 
 ### Day 5
 - ... David
